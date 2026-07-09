@@ -239,3 +239,52 @@ Ul a {
   font-size: 0.85rem;
   margin-top: 10px;
 }
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px){
+
+    .navbar{
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    .nav-search{
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .hero-section{
+        height: 300px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero-msg{
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .shop-section{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .box{
+        width: 90%;
+        margin: 10px 0;
+    }
+
+    .box-img{
+        width: 100%;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+
+    h2{
+        font-size: 22px;
+    }
+}
